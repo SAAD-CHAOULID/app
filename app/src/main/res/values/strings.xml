@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Ma Gestion École</string>
+    <string name="label_nom">Saisir le Nom :</string>
+    <string name="label_prenom">Saisir le Prénom :</string>
+    <string name="label_id">Numéro d\'Identification (ID) :</string>
+    <string name="btn_valider">Ajouter l\'Étudiant</string>
+    <string name="btn_chercher">Rechercher</string>
+    <string name="btn_supprimer">Supprimer cet ID</string>
+    <string name="hint_nom">Ex: CHAOULID</string>
+    <string name="hint_prenom">Ex: Saad</string>
+    <string name="hint_id">Entrez l\'ID ici</string>
+</resources>
